@@ -37,7 +37,8 @@
   --heading-font-size-xs: 22px;
 
   /* nav height */
-  --nav-height: 64px;
+  --nav-height: 72px;
+  --nav-gap: 12px; /* space around the floating header card */
 }
 
 /* fallback fonts */
@@ -85,7 +86,7 @@ body.appear {
 }
 
 header {
-  height: var(--nav-height);
+  height: calc(var(--nav-height) + (2 * var(--nav-gap)));
 }
 
 header .header,
